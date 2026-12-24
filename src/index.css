@@ -1,0 +1,12 @@
+@font-face {
+  font-family: Inter;
+  src: url("../src/assets/fonts/");
+}
+@import "tailwindcss";
+:root {
+  color-scheme: light;
+}
+
+@theme {
+  --font-inter: Inter, "sans-serif";
+}
