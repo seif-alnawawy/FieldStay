@@ -1,12 +1,94 @@
-@font-face {
-  font-family: Inter;
-  src: url("../src/assets/fonts/");
-}
 @import "tailwindcss";
+
 :root {
   color-scheme: light;
+
+  /* Surfaces and borders */
+  --canvas: #f6f7fb;
+  --surface: #ffffff;
+  --muted: #f1f2f8;
+  --border: #e3e6f0;
+
+  /* Text and actions */
+  --ink: #1a2033;
+  --sub: #505a72;
+  --dim: #626c84;
+  --accent: #4d43d7;
+  --action: #4d43d7;
+  --on-action: #ffffff;
+  --soft: #eceaff;
+  --hero: #222048;
+
+  /* Status and data */
+  --blue: #2454a4;
+  --blue-bg: #e8f1ff;
+  --green: #176848;
+  --green-bg: #e1f5eb;
+  --red: #a12e44;
+  --red-bg: #fdecf0;
+  --plot: #9d96fa;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --canvas: #11121a;
+  --surface: #1a1c28;
+  --muted: #232637;
+  --border: #303448;
+
+  --ink: #f1f2fc;
+  --sub: #b1bad3;
+  --dim: #9aa5c2;
+  --accent: #a69fff;
+  --action: #6558df;
+  --on-action: #ffffff;
+  --soft: #2d2853;
+  --hero: #222048;
+
+  --blue: #a9c7ff;
+  --blue-bg: #243758;
+  --green: #82deb3;
+  --green-bg: #203f37;
+  --red: #ff9fb0;
+  --red-bg: #482732;
+  --plot: #8d81fa;
 }
 
 @theme {
-  --font-inter: Inter, "sans-serif";
+  --font-sans: "Inter Variable", "sans-serif";
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+
+  --color-ink: var(--ink);
+  --color-sub: var(--sub);
+  --color-dim: var(--dim);
+  --color-accent: var(--accent);
+  --color-action: var(--action);
+  --color-on-action: var(--on-action);
+  --color-soft: var(--soft);
+  --color-hero: var(--hero);
+
+  --color-blue: var(--blue);
+  --color-blue-bg: var(--blue-bg);
+  --color-green: var(--green);
+  --color-green-bg: var(--green-bg);
+  --color-red: var(--red);
+  --color-red-bg: var(--red-bg);
+  --color-plot: var(--plot);
+
+  /* Shared by both modes: #121129 at 91% */
+  --color-overlay: rgb(18 17 41 / 91%);
+}
+
+@layer base {
+  body {
+    background-color: var(--canvas);
+    color: var(--ink);
+  }
 }
